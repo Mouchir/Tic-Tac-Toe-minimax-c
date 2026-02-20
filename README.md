@@ -10,7 +10,7 @@ This has **no impact** on the game’s behavior.
 
 
 ## 🎥 Gameplay Demo (includes mp4 Video)
-Click this link 👉[](assets/Gameplay_demo.mp4)
+Click this link 👉[Gameplay Demo](assets/Gameplay_demo.mp4)
 
 ## 🎯 Features
 - Variety of diffculties from easy -> insane
